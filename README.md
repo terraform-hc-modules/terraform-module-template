@@ -2,6 +2,8 @@
 
 This repository is a **GitHub template** used to create per-module repositories for the [Terraform Registry](https://registry.terraform.io/) under the GitHub organization [`terraform-hc-modules`](https://github.com/terraform-hc-modules).
 
+Maintained by [CloudDrove](https://clouddrove.com/open-source): 200+ open-source Terraform modules for AWS, Azure, GCP, DigitalOcean, Cloudflare and Hetzner Cloud.
+
 ## Provider
 
 All modules created from this template target the Hetzner Cloud provider:

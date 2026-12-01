@@ -39,6 +39,10 @@ module "{{MODULE_NAME}}" {
 - [Basic](./examples/basic) - Minimal configuration example
 - [Terragrunt](./examples/terragrunt/basic) - Terragrunt wrapper example
 
+## Maintainers
+
+Maintained by [CloudDrove](https://clouddrove.com/open-source): 200+ open-source Terraform modules for AWS, Azure, GCP, DigitalOcean, Cloudflare and Hetzner Cloud.
+
 ## Contributing
 
 Contributions are welcome! Please read our [contributing guidelines](CONTRIBUTING.md) and submit pull requests to the `main` branch.
